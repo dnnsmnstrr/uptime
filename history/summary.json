@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/muensterer.lol.ico",
     "slug": "homepage",
     "status": "down",
-    "uptime": "63.48%",
+    "uptime": "63.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "77.57%",
+    "uptimeYear": "77.85%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -96,8 +96,7 @@
       "2025-12-04": 1440,
       "2025-12-03": 1440,
       "2025-12-02": 1440,
-      "2025-12-01": 1440,
-      "2025-11-30": 1440
+      "2025-12-01": 1440
     }
   },
   {
@@ -111,10 +110,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 153,
-    "timeDay": 282,
-    "timeWeek": 163,
-    "timeMonth": 176,
+    "time": 152,
+    "timeDay": 50,
+    "timeWeek": 148,
+    "timeMonth": 174,
     "timeYear": 131,
     "dailyMinutesDown": {
       "2026-04-25": 22
@@ -132,10 +131,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 340,
-    "timeDay": 517,
-    "timeWeek": 383,
-    "timeMonth": 378,
-    "timeYear": 335,
+    "timeDay": 521,
+    "timeWeek": 418,
+    "timeMonth": 386,
+    "timeYear": 336,
     "dailyMinutesDown": {
       "2026-04-25": 22
     }
